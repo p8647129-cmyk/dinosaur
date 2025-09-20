@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>帰属とライセンス — WIKIDINO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./">WIKIDINO</a></header>
+<main class="container">
+  <h1>帰属とライセンス</h1>
+  <p>本文は Wikipedia から取得し、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noopener">CC BY-SA 4.0</a> に基づき再配布しています。各ページ下部に原典URL、履歴、取得日時、改変の有無を表示しています。</p>
+  <div id="attribList"></div>
+</main>
+<footer class="footer"><small>CC BY-SA 4.0.</small></footer>
+<script>
+fetch('attributions/attribution.json').then(r=>r.json()).then(data=>{
+  const root = document.getElementById('attribList');
+  const ul = document.createElement('ul'); ul.className='pagelist';
+  (data.pages||[]).forEach(p=>{
+    const li = document.createElement('li');
+    li.innerHTML = `<a href="${p.path}">${p.title}</a> — <a href="${p.source_url}" target="_blank">Wikipedia</a> (<a href="${p.history_url}" target="_blank">履歴</a>), 取得: ${p.retrieved_at}, 改変: ${p.modified?'あり':'なし'}`;
+    ul.appendChild(li);
+  });
+  root.appendChild(ul);
+});
+</script>
+</body>
+</html>

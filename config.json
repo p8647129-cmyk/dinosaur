@@ -1,0 +1,22 @@
+{
+  "language": "ja",
+  "seed_categories": [
+    "Category:恐竜",
+    "Category:スピノサウルス科",
+    "Category:竜盤類",
+    "Category:鳥盤類",
+    "Category:白亜紀の恐竜",
+    "Category:ジュラ紀の恐竜"
+  ],
+  "max_depth": 1,
+  "max_pages": 500,
+  "blacklist_prefixes": [
+    "Category:",
+    "Template:",
+    "Help:",
+    "File:",
+    "Portal:",
+    "Special:"
+  ],
+  "download_images": false
+}

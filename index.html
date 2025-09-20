@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WIKIDINO — 恐竜Wikipediaミラー</title>
+  <meta name="description" content="Wikipediaの恐竜記事をCC BY-SA 4.0に基づき再配布する非公式サイト。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./">WIKIDINO</a>
+  <nav>
+    <a href="./">ホーム</a>
+    <a href="attribution.html">帰属とライセンス</a>
+    <a href="about.html">このサイトについて</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <h1>恐竜だけの Wikipedia ミラー</h1>
+    <p class="lead">本文は <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noopener">CC BY-SA 4.0</a> の条件に従い、Wikipedia の各記事を再配布しています。</p>
+    <div class="search">
+      <input id="q" type="search" placeholder="恐竜名・時代・地名などで検索">
+      <button id="btnSearch">検索</button>
+    </div>
+  </section>
+  <section>
+    <h2>収録ページ</h2>
+    <ul id="list" class="pagelist"></ul>
+  </section>
+</main>
+<footer class="footer">
+  <small>Text from Wikipedia, licensed under CC BY-SA 4.0. Images have separate licenses.</small>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

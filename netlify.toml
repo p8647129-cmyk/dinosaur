@@ -1,0 +1,6 @@
+[build]
+  publish = "."
+  command = "python build.py || echo 'Build locally and deploy static files.'"
+
+[build.environment]
+  PYTHON_VERSION = "3.11"
